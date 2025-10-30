@@ -1,0 +1,25 @@
+
+DATA CLEANING REPORT
+Generated: 2025-10-30 08:40:17
+==================================================
+
+INPUT FILE: sample_messy_data.csv
+
+STATISTICS:
+- Original rows: 14
+- Final rows: 12
+- Duplicates removed: 2
+- Emails cleaned: 10
+- Phone numbers standardized: 11
+- Email domains extracted: 12
+- Area codes extracted: 12
+
+ERRORS FOUND: 2
+WARNINGS: 1
+
+ERROR DETAILS:
+  - Row 6: Invalid email 'sarah.jones@web'
+  - Row 12: Invalid email 'invalid-email@'
+
+WARNINGS:
+  - Found 1 phone numbers used multiple times

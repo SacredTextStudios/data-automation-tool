@@ -1,0 +1,13 @@
+name,email,phone,company,email_domain,area_code
+John Smith,john.smith@email.com,(555) 123-4567,Acme Corp,email.com,555
+Jane Doe,jane.doe@company.com,(555) 123-4567,Tech Solutions,company.com,555
+Bob Wilson,bob@test.com,(555) 987-6543,DataCo,test.com,555
+Sarah Jones,sarah.jones@web,(555) 999-8888,Analytics Inc,web,555
+Mike Brown,mike@company.com,(555) 777-4444,StartupXYZ,company.com,555
+Alice Green,alice.green@email.com,(555) 666-5555,Global Enterprises,email.com,555
+Tom Davis,tom.davis@domain.com,(555) 999-8877,Innovation Labs,domain.com,555
+Emily White,emily.white@test.com,(555) 333-2222,Creative Agency,test.com,555
+David Lee,invalid-email@,(555) 111-2222,Marketing Pro,,555
+Lisa Taylor,lisa@company.com,(555) 444-5555,Services Ltd,company.com,555
+Chris Martin,chris.martin@email.com,(555) 888-9999,Design Studio,email.com,555
+Anna Garcia,anna.garcia@test.com,(555) 222-3333,Consulting Group,test.com,555

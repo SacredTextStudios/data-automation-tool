@@ -1,0 +1,17 @@
+name,email,phone,company
+John Smith,JOHN.SMITH@EMAIL.COM,555-123-4567,Acme Corp
+Jane Doe,jane.doe@company.com,5551234567,Tech Solutions
+John Smith,JOHN.SMITH@EMAIL.COM,555-123-4567,Acme Corp
+Bob Wilson,  bob@test.com  ,1-555-987-6543,DataCo
+Sarah Jones,sarah.jones@web,555.999.8888,Analytics Inc
+Mike Brown,mike@company.com,(555) 777-4444,StartupXYZ
+
+
+Alice Green,alice.green@email.com,5556665555,Global Enterprises
+Tom Davis,tom.davis@domain.com,15559998877,Innovation Labs
+John Smith,JOHN.SMITH@EMAIL.COM,555-123-4567,Acme Corp
+Emily White,EMILY.WHITE@test.COM  ,555 333 2222,Creative Agency
+David Lee,invalid-email@,555-111-2222,Marketing Pro
+Lisa Taylor,lisa@company.com,555-444-5555,Services Ltd
+Chris Martin,chris.martin@email.com,555-888-9999,Design Studio
+Anna Garcia,anna.garcia@test.com,5552223333,Consulting Group
